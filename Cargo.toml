@@ -1,0 +1,13 @@
+[package]
+name = "data-recovery"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.75"
+description = "Local, unprivileged Linux CLI that carves intact PNG and JPEG files out of an existing raw disk image without modifying it."
+license = "Apache-2.0"
+publish = false
+
+# Task 1 scaffold: no third-party dependencies yet. Implementation tasks add
+# dependencies (for example a vetted SHA-256 crate) through the integration
+# owner so the committed lockfile stays under review. See docs/AGENT_PLAYBOOK.md.
+[dependencies]
