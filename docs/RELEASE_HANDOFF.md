@@ -29,8 +29,8 @@ The release binary scanned and recovered a synthetic PNG at the end of a sparse 
 | Item | Value |
 | --- | --- |
 | Date of this handoff | 2026-12-06 |
-| Version control | **None** — the working tree is not a git repository. See Open issue INT-1. |
-| Revision identifier | Not available (no VCS). Pin one before review (INT-1). |
+| Version control | git; pushed to `github.com/prithvee-07/DataRecoveryTool` (branch `main`). |
+| Revision identifier | `bff7dd23e914db2f5031047bc5f1851811271dbe` (initial import; `Cargo.lock` committed). |
 | Package / version | `data-recovery` 0.1.0 |
 | Rust edition / MSRV | 2021 / `rust-version = "1.75"` |
 | Toolchain used here | rustc 1.100.1 (2026-11-25), cargo 1.100.1; `rust-toolchain.toml` pins channel `stable` + `rustfmt`, `clippy` |
@@ -140,10 +140,11 @@ items most needing review.
 
 ### Integration
 - Clean-tree build, format, lint, tests, and release build pass (Section 4).
-- **INT-1 (blocking):** the working tree is not under version control, so there
-  is no committed revision or committed `Cargo.lock` to anchor review and
-  release. Initialize a repository, commit the tree including `Cargo.lock`, and
-  record the revision here before review proceeds.
+- **INT-1 (resolved):** the tree is now under git and pushed to
+  `github.com/prithvee-07/DataRecoveryTool` (`main`). The revision to anchor
+  review and release is recorded in Section 2
+  (`bff7dd23e914db2f5031047bc5f1851811271dbe`); `Cargo.lock` is committed.
+  Remaining: the security reviewer and QA passes below still gate release.
 
 ### Security reviewer
 - **SEC-1:** Review (or replace) the hand-rolled `hash::Sha256Hasher` and PNG
